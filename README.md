@@ -1,2 +1,1 @@
-## Brain Tumor detection
-
+## Tumor Detection
